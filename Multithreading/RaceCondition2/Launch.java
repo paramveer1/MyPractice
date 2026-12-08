@@ -2,14 +2,17 @@ package Multithreading.RaceCondition2;
 
 public class Launch {
     public static void main(String[] args) {
-        MyThread myThread1 = new MyThread();
-                MyThread myThread2 = new MyThread();
-                myThread1.start();
-                myThread2.start();
-                // for(int i  = 1 ;i<99;i++){
-                                    System.out.println(MyThread.count);
-
-                // }a
+        // MyThread myThread1 = new MyThread();
+        //         MyThread myThread2 = new MyThread();
+                MyThread myThread[] = new MyThread[100];
+                for(int i = 0;i< myThread.length;i++){
+                    myThread[i]=new MyThread();
+                   
+                    myThread[i].start();
+                      try{
+                    myThread[i].join();
+               
+               
                
 
 
@@ -17,5 +20,21 @@ public class Launch {
 
         
     }
-    
+    catch(InterruptedException e    ){
+        System.out.println(e);
+
+    }
+
+    myThread[i].show();
+
+
+
+
+                }
+                
+               
+                
+              
+     
+    }
 }
