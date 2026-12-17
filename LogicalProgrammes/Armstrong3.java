@@ -6,8 +6,8 @@ public class Armstrong3 {
 
     public static void main(String [] args){
         System.out.println("Enter number to check Armstrong");
-        Scanner sc = new Scanner(System.in);  //
-       int num =  sc.nextInt();   //
+        Scanner sc = new Scanner(System.in);  
+       int num =  sc.nextInt();   
         int temp = num;
         int count = 0;
 
