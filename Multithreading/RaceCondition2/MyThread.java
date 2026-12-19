@@ -3,7 +3,10 @@ class MyThread extends  Thread {
      static int count = 0;
    public void run(){
 
- count++;
+ for(int i = 1;i<= 5;i++){
+  count++;
+}
+  
 
    
  
